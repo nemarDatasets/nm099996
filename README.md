@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.5072%2Ffk2nm099996-blue)](https://doi.org/10.5072/fk2nm099996)
+
 [![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000132-blue)](https://doi.org/10.82901/nemar.nm000132)
 
 # ERP CORE (Compendium of Open Resources and Experiments)
