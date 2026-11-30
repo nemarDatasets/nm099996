@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
+  "title": "ERP CORE: one-subject staging compute fixture of nm000132",
+  "description": "This record is a one-subject staging compute fixture of the full ERP CORE dataset (nm000132); it contains data from a single participant and is intended for pipeline testing rather than analysis. ERP CORE (Compendium of Open Resources and Experiments) is an open resource of optimized paradigms, experiment control scripts, example EEG data, processing pipelines, and results for seven widely used ERP components. The full dataset contains raw EEG from 40 neurotypical adults performing six tasks that elicit the N170, MMN, N2pc, N400, P3, LRP, and ERN.",
+  "methods_description": "Forty neurotypical adults completed six tasks in randomized order: Eriksen flanker, passive auditory oddball, face perception, visual search, word pair judgment, and active visual oddball. Task parameters were counterbalanced where possible, interstimulus intervals were jittered, and participant-controlled rest breaks were given between blocks.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Emily S. Kappenman": {
       "orcid": "0000-0002-2789-015X"
@@ -18,6 +23,35 @@
       "orcid": "0000-0002-3725-1474"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "N170"
+    },
+    {
+      "term": "mismatch negativity"
+    },
+    {
+      "term": "N2pc"
+    },
+    {
+      "term": "N400"
+    },
+    {
+      "term": "P3"
+    },
+    {
+      "term": "lateralized readiness potential"
+    },
+    {
+      "term": "error-related negativity"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.82901/nemar.nm000132",
@@ -42,7 +76,7 @@
     {
       "identifier": "10.1016/j.neuroimage.2020.117465",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.31234/osf.io/4azqm",
@@ -55,14 +89,11 @@
       "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "ERP CORE: one-subject staging compute fixture of nm000132",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "615 MB (174 files)"
   ],
@@ -78,39 +109,5 @@
     ".wav",
     ".yml"
   ],
-  "description": "ERP CORE is an open resource of optimized paradigms, experiment control scripts, and example EEG data from 40 neurotypical adults. It covers six tasks that elicit seven widely used ERP components: N170, MMN, N2pc, N400, P3, LRP, and ERN. This record is a one-subject staging fixture of the full dataset and is formatted in BIDS with event codes, stimuli, and demographic information.",
-  "methods_description": "Participants completed six tasks in randomized order with counterbalanced parameters: Eriksen flanker, passive auditory oddball, face perception, visual search, word pair judgment, and active visual oddball. Interstimulus intervals were jittered, trials were organized in blocks, and participants took self-paced rest breaks between blocks.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Event-Related Potentials, P300",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
-    },
-    {
-      "term": "N170"
-    },
-    {
-      "term": "mismatch negativity"
-    },
-    {
-      "term": "N2pc"
-    },
-    {
-      "term": "N400"
-    },
-    {
-      "term": "P3"
-    },
-    {
-      "term": "lateralized readiness potential"
-    },
-    {
-      "term": "error-related negativity"
-    }
-  ],
-  "source_hash": "de88e3e92f7c18f29dc655434b2190cb10f52e24b3510c083db5e14e9ebff189"
+  "source_hash": "9a315e7ba2dd06b6db87ace2f6eade3b4497d62fb9a08f3b3379dc30c5a12bcc"
 }
